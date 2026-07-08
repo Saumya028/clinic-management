@@ -10,6 +10,7 @@ import {
   Heart,
   ChevronLeft,
   ChevronRight,
+  BarChart3,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useAuth } from '@/components/providers/auth-provider';
@@ -41,6 +42,7 @@ const receptionNav: NavItem[] = [
   { label: 'Dashboard', href: '/reception', icon: <LayoutDashboard className="w-5 h-5" /> },
   { label: 'Appointments', href: '/reception/appointments', icon: <CalendarDays className="w-5 h-5" /> },
   { label: 'Patients', href: '/reception/patients', icon: <Users className="w-5 h-5" /> },
+  { label: 'Reports', href: '/reception/reports', icon: <BarChart3 className="w-5 h-5" /> },
 ];
 
 export function Sidebar({ collapsed, onToggle }: SidebarProps) {
