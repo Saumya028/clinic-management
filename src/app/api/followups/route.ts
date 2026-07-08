@@ -99,7 +99,7 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
               full_name
             )
           ),
-          appointments (
+          appointments:appointments!followups_appointment_id_fkey (
             id,
             appointment_date,
             appointment_time
